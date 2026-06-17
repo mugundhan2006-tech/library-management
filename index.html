@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Library Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Library Management System</h1>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Add Book</h2>
+      <form id="addBookForm">
+        <input id="bookTitle" placeholder="Title" required>
+        <input id="bookAuthor" placeholder="Author" required>
+        <input id="bookISBN" placeholder="ISBN" required>
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Add Member</h2>
+      <form id="addMemberForm">
+        <input id="memberName" placeholder="Member name" required>
+        <input id="memberId" placeholder="Member ID" required>
+        <button type="submit">Add Member</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Search Books</h2>
+      <input id="searchInput" placeholder="Search by title or author">
+      <div id="searchResults" class="list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Books</h2>
+      <div id="booksList" class="list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Members</h2>
+      <div id="membersList" class="list"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Borrowing Records</h2>
+      <div id="recordsList" class="list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
